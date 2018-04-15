@@ -1,12 +1,13 @@
 
 
+
 > Written with [StackEdit](https://stackedit.io/).
 # Tools
 
- - Add Vertices
- - Add Edges
- - Select
- - Add Walks
+ - [Add Vertices](#Add-Vertices)
+ - [Add Edges](#Add-Edges)
+ - [Select](#Select)
+ - [Add Walks](#Add-Walks)
 
 ## Add Vertices
 Use the Add Vertices tool to add vertices to the canvas. Select the tool in the toolbar, in the Tools menu, or use the keyboard shortcut (V). Click anywhere on the canvas to add a vertex at that position. Any vertices you add will also be added to the [Vertices Sidebar List](https://github.com/DuffyScottC/GraphTheoryHelper/wiki/Inspector).
