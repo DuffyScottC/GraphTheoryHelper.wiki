@@ -4,9 +4,9 @@
 > Written with [StackEdit](https://stackedit.io/).
 # Tools
 
- - [Add Vertices](#Add-Vertices)
- - [Add Edges](#Add-Edges)
- - [Select](#Select)
+ - [Add Vertices](#add-vertices)
+ - [Add Edges](##add-edges)
+ - [Select](##Select)
  - [Add Walks](#Add-Walks)
 
 ## Add Vertices
